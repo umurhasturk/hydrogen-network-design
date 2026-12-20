@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Multi-period stochastic network design for combined natural gas and hydrogen distribution"
+message: "If you use this software, please cite the associated paper."
+type: software
+authors:
+  - family-names: Hasturk
+    given-names: Umur
+    orcid: "https://orcid.org/0000-0002-5941-6831"
+  - family-names: Schrotenboer
+    given-names: Albert H.
+  - family-names: Roodbergen
+    given-names: Kees Jan
+  - family-names: Ursavas
+    given-names: Evrim
+repository-code: "https://github.com/umurhasturk/hydrogen-network-design"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Hasturk
+      given-names: Umur
+    - family-names: Schrotenboer
+      given-names: Albert H.
+    - family-names: Roodbergen
+      given-names: Kees Jan
+    - family-names: Ursavas
+      given-names: Evrim
+  title: "Multi-period stochastic network design for combined natural gas and hydrogen distribution"
+  journal: "EURO Journal on Transportation and Logistics"
+  volume: 15
+  year: 2026
+  pages: "100178"
+  doi: "10.1016/j.ejtl.2026.100178"
